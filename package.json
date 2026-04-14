@@ -1,0 +1,27 @@
+{
+  "name": "@tanazd2/system",
+  "version": "2.2.2",
+  "description": "",
+  "keywords": [
+    "cli",
+    "android",
+    "linux",
+    "system",
+    "systemctl"
+  ],
+  "homepage": "https://github.com/tanazd2/System#readme",
+  "bugs": {
+    "url": "https://github.com/tanazd2/System/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tanazd2/System.git"
+  },
+  "license": "MIT",
+  "author": "tanazd1",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
